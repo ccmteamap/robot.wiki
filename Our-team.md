@@ -1,4 +1,4 @@
 | Team Besturing |  Team Pomp  | Team Emmer|
 | ------------- | ------------- | -------------|
-| <img src="http://i.imgur.com/mGcmrc8.jpg" height="100px"> <br / >Ski De Keersmaecker | Koen Schauwaert | Robbe Goethals |
-| Ruven Salamon  | <img src="http://i.imgur.com/t2uQBbL.jpg" height="100px"> <br />Maarten Wachters | Wouter Peetermans |
+| <img src="http://i.imgur.com/mGcmrc8.jpg" height="150px"> <br / >Ski De Keersmaecker | <img src="https://scontent-bru2-1.xx.fbcdn.net/v/t1.0-9/599709_4886505526456_657933602_n.jpg?oh=cc079b3a4fe1f530a32ce47896fc325d&oe=59356874" height="150px"> <br />Koen Schauwaert | <img src="http://i.imgur.com/t2uQBbL.jpg" height="150px"> <br />Robbe Goethals |
+| <img src="http://i.imgur.com/t2uQBbL.jpg" height="150px"> <br />Ruven Salamon  | <img src="http://i.imgur.com/t2uQBbL.jpg" height="150px"> <br />Maarten Wachters | <img src="http://i.imgur.com/t2uQBbL.jpg" height="150px"> <br />Wouter Peetermans |
