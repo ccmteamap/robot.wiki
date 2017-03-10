@@ -1,4 +1,4 @@
 | Team Besturing |  Team Pomp  | Team Emmer|
 | ------------- | ------------- | -------------|
-| Ski De Keersmaecker![](http://i.imgur.com/mGcmrc8.jpg) | Content Cell  ||
+| ![](http://i.imgur.com/mGcmrc8.jpg) Ski De Keersmaecker | Content Cell  ||
 | Content Cell  | Content Cell  ||
