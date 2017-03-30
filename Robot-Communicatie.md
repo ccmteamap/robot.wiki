@@ -1,6 +1,6 @@
 Communicatie met de robot gebeurt via null terminated strings. Een newline geeft het begin van een nieuw commando aan.
 ## Commando's zijn van de vorm:
-command (nummer parameter waarde)<br/>
+**command (nummer parameter waarde)<br/>**
 [RPSM] ([012] [SP] [-255-255])
 
 ### command
