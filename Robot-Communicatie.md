@@ -1,13 +1,20 @@
 Communicatie met de robot gebeurt via null terminated strings. Een newline geeft het begin van een nieuw commando aan.
 ## Commando's zijn van de vorm:
-**command (nummer parameter waarde)<br/>**
-[RPSM] ([012] [SP] [-255-255])
+**command (onderdeel)(nummer parameter waarde)<br/>**
+[RPSMD] ([STAM])([012] [SP] [-255-255])
 
 ### command
 R: Start/hervat het programma (Run).<br/>
 P: Pauzeer het programma. De huidige staat veranderd niet (Pause). <br/>
 S: Stop het programma. De huidige staat gaat verloren en de robot zet zich in de beginstand (Stop). <br/>
 M: Verander 1 v.d. parameters van 1 v.d. motoren (Motor).<br/>
+D: Verander welke debug informatie er verzonden wordt (Debug). <br/>
+
+### onderdeel
+S: Stuur informatie over de sensoren door. <br/>
+T: Stuur informatie over de staat door. <br/>
+A: Stuur informatie over de afstanden door. <br/>
+M: Stuur informatie over de motoren door. <br/>
 
 ### nummer
 0: Nummer van main motor.<br/>
@@ -28,3 +35,9 @@ M 1 S 134
 
 - Pauzeer de robot:<br/>
 P
+
+- Stuur debugging informatie over de afstand, motoren en sensoren door:<br/>
+D A M S
+
+- Stuur geen debugging informatie door:<br/>
+D
