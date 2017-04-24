@@ -1,4 +1,4 @@
-Communicatie met de robot gebeurt via null terminated strings. Een newline geeft het begin van een nieuw commando aan.
+Communicatie met de robot gebeurt via newline terminated strings. Een newline geeft het einde van een commando aan. Vergeet dus niet om de serial monitor zo in te stellen dat deze een newline toevoegt.
 ## Commando's zijn van de vorm:
 **command (onderdeel)(nummer parameter waarde)<br/>**
 [RPSMD] ([STAM])([012] [SP] [-255-255])
